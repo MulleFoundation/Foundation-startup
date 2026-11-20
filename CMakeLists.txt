@@ -31,6 +31,10 @@ endif()
 # this is an option
 set( CREATE_OBJC_LOADER_INC OFF)
 
+# a startup library has no stage2 source (MulleObjCDeps+, Foundation-startup.m)
+# to generate an objc-deps.inc from, so it must not ask cmake for one
+set( CREATE_OBJC_DEPS_INC OFF)
+
 if( LINK_PHASE)
    include( Dependencies OPTIONAL)
 endif()
