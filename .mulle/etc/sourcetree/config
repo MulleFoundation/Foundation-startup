@@ -1,1 +1,1 @@
-Foundation;${FOUNDATION_NODETYPE:-tar};no-bequeath,no-header,no-link,no-singlephase;9B10611B-9BF7-4A6E-A854-EE3E013FC544;${FOUNDATION_URL:-https://github.com/MulleFoundation/Foundation/archive/${MULLE_TAG}.tar.gz};${FOUNDATION_BRANCH};${FOUNDATION_TAG:-latest};;
+Foundation;${FOUNDATION_NODETYPE:-tar};no-bequeath,no-header,no-link,no-singlephase;9B10611B-9BF7-4A6E-A854-EE3E013FC544;${FOUNDATION_URL:-https://github.com/MulleFoundation/Foundation/archive/${MULLE_TAG}.tar.gz};${FOUNDATION_BRANCH};${FOUNDATION_TAG:-latest-0.23};;
