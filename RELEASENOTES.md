@@ -1,3 +1,16 @@
+### 0.21.2
+
+
+
+
+
+
+* Update mulle-sde homepage links to https://mulle-sde.github.io/
+
+
+* startup libraries no longer fail because they have no stage2 source to generate an objc-deps.inc from
+* objc-deps.inc generation now also requires `MULLE_REFLECT` to be enabled
+
 ### 0.21.1
 
 
